@@ -18,5 +18,3 @@ Audit all unstructured agent-facing text in this repo (AGENTS.md, skills, cursor
    - Grade blinded diffs + built artifacts only (strip branch names, SHAs, and notes) using a separate judge model + automated probe tests.
 
 4. Report the scorecard, which docs/skills were never opened, where extra text hurt or helped, and delete everything that fails the pre-registered prune rule. Turn any recurring failure modes into tests or lints, not new prose.
-@t128n
-Comment
