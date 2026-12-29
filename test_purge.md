@@ -1,0 +1,1 @@
+Delete every test that isn't earning its keep. Run the suite 10 times to find flakes, and check the last 30 days of CI for tests that caught real regressions. Keep those. Cut tests that can't fail, repeat what the types prove, or test the framework. One PR, with suite time and CI wall time before and after.

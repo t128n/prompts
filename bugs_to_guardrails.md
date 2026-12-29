@@ -1,0 +1,1 @@
+Go through every bug we've ever fixed. For each one, add the type, lint rule or CI check that would have made it impossible, and prove it fails on the original bug. Keep going until 90% are covered, then list the ones you couldn't cover and why.

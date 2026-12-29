@@ -1,0 +1,1 @@
+Check every open issue and PR against the current code. Propose closing whatever is fixed, duplicate, stale or out of scope, but leave anything a maintainer touched in the last 7 days. Show me totals, 20 examples including the doubtful ones, and sample comments. Close nothing until I approve.

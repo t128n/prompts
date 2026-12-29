@@ -1,0 +1,1 @@
+Mine my agent history for failures that keep recurring and rebuild each as a minimal eval. Confirm it still fails the same way before fixing anything. Then improve the skills, tools and instructions until the score stops rising, holding some cases back to catch overfitting.
